@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "bays": [
+    {
+      "id": "inbox",
+      "name": "Proyectos",
+      "theme": "plan",
+      "strips": [
+        {
+          "id": "ZM–04",
+          "project": "Zombie Machines",
+          "category": "Material del taller",
+          "date": "18 DIC",
+          "event": "Revisión",
+          "budget": "ARS 85.000",
+          "budgetNote": "Estimado",
+          "next": "Cerrar temario"
+        },
+        {
+          "id": "DA–07",
+          "project": "Portfolio de obra",
+          "category": "Fichas de obra",
+          "date": "21 DIC",
+          "event": "Revisión",
+          "budget": "—",
+          "budgetNote": "Sin estimar",
+          "next": "Elegir fotos"
+        },
+        {
+          "id": "DA–12",
+          "project": "Guarda Pampa",
+          "category": "Textil electrónico",
+          "date": "16 DIC",
+          "event": "Prueba de luz",
+          "budget": "ARS 240.000",
+          "budgetNote": "Estimado",
+          "next": "Probar matriz"
+        },
+        {
+          "id": "ZM–09",
+          "project": "Matrices y pantallas",
+          "category": "Taller",
+          "date": "19 DIC",
+          "event": "Clase piloto",
+          "budget": "ARS 62.000",
+          "budgetNote": "Estimado",
+          "next": "Armar demo"
+        },
+        {
+          "id": "DA–03",
+          "project": "Aguayo",
+          "category": "Documentación",
+          "date": "SIN FECHA",
+          "event": "Respuesta",
+          "budget": "—",
+          "budgetNote": "Sin estimar",
+          "next": "Esperar respuesta"
+        },
+        {
+          "id": "ZM–14",
+          "project": "Repair-A-Ton",
+          "category": "Taller de reparación",
+          "date": "22 DIC",
+          "event": "Confirmación",
+          "budget": "ARS 30.000",
+          "budgetNote": "Estimado",
+          "next": "Confirmar sede"
+        },
+        {
+          "id": "DA–05",
+          "project": "Concepto Informático",
+          "category": "Portfolio",
+          "date": "10 DIC",
+          "event": "Publicación",
+          "budget": "ARS 0",
+          "budgetNote": "Final",
+          "next": "Ficha publicada"
+        },
+        {
+          "id": "ZM–02",
+          "project": "Magma 26",
+          "category": "Publicación",
+          "date": "28 NOV",
+          "event": "Publicación",
+          "budget": "ARS 0",
+          "budgetNote": "Final",
+          "next": "Nota publicada"
+        }
+      ],
+      "position": 0
+    }
+  ],
+  "bin": [],
+  "done": []
+}
